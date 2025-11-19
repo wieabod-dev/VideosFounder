@@ -1,0 +1,6 @@
+﻿python-telegram-bot==20.3
+yt-dlp
+Pillow
+requests
+nest_asyncio
+ffmpeg-python
